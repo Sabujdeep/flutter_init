@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_auth_app/screens/about_screen.dart';
 import 'package:flutter_auth_app/screens/home_screen.dart';
+import 'package:flutter_auth_app/screens/more_screen.dart';
 import 'screens/welcome_screen.dart';
 import 'screens/login_screen.dart';
 import 'screens/register_screen.dart';
@@ -11,7 +13,7 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  @override 
+  @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Flutter Auth App',
@@ -27,6 +29,8 @@ class MyApp extends StatelessWidget {
         '/login': (context) => const LoginScreen(),
         '/register': (context) => const RegisterScreen(),
         '/home': (context) => const HomeScreen(),
+        '/about': (context) => const AboutScreen(),
+        '/more': (context) => const MoreScreen(),
       },
     );
   }
